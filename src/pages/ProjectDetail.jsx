@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "../stylesheets/ProjectDetail.css";
+import KickshubHero from '../assets/images/kickshub-hero-section.png'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -245,8 +246,7 @@ const projectDetails = {
     ],
     liveUrl: "https://kickshub-otsa.onrender.com/",
     githubUrl: "https://github.com/OMKAR4587/kickshub",
-    heroImage:
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=2200&q=85",
+    heroImage: KickshubHero,
     images: [
       "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1800&q=85",
       "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=1800&q=85",
@@ -314,30 +314,30 @@ function ProjectDetail() {
           },
           "-=0.7",
         )
-        .from(
-          ".case-hero-visual",
-          {
-            clipPath: "inset(20% 15% 20% 15% round 20px)",
-            scale: 1.12,
-            autoAlpha: 0,
-            duration: 1.5,
-            ease: "power3.inOut",
-          },
-          "-=0.6",
-        );
+        // .from(
+        //   ".case-hero-visual",
+        //   {
+        //     clipPath: "inset(20% 15% 20% 15% round 20px)",
+        //     scale: 1.12,
+        //     autoAlpha: 0,
+        //     duration: 1.5,
+        //     ease: "power3.inOut",
+        //   },
+        //   "-=0.6",
+        // );
 
       // 02 — HERO PARALLAX
-      gsap.to(".case-hero-visual img", {
-        yPercent: 20,
-        scale: 1.08,
-        ease: "none",
-        scrollTrigger: {
-          trigger: ".case-hero-visual",
-          start: "top bottom",
-          end: "bottom top",
-          scrub: 1.5,
-        },
-      });
+      // gsap.to(".case-hero-visual img", {
+      //   yPercent: 20,
+      //   scale: 1.08,
+      //   ease: "none",
+      //   scrollTrigger: {
+      //     trigger: ".case-hero-visual",
+      //     start: "top bottom",
+      //     end: "bottom top",
+      //     scrub: 1.5,
+      //   },
+      // });
 
       // 03 — SECTION REVEALS
       gsap.utils.toArray(".case-reveal").forEach((element) => {
@@ -576,7 +576,7 @@ function ProjectDetail() {
           </span>
         </div>
 
-        <div className="case-scroll-cue">SCROLL TO EXPLORE ↓</div>
+        {/* <div className="case-scroll-cue">SCROLL TO EXPLORE ↓</div> */}
       </header>
 
       <section className="case-introduction case-reveal">

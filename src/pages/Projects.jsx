@@ -6,6 +6,7 @@ import ProjectCardAnimation from "../hooks/ProjectCardAnimation";
 // import overlayImg from "../assets/images/project-one-bg.png";
 import dashforgeProject from "../assets/videos/dashforge-project-overview.mp4";
 import kickshubProject from "../assets/videos/kickshub-project-overview.mp4";
+import novachatProject from '../assets/videos/novachat-project-overview.mp4'
 
 const projects = [
   {
@@ -121,7 +122,7 @@ export default function Projects() {
                   preload="metadata"
                   aria-label="Dashforge project preview"
                 >
-                  <source src={dashforgeProject} type="video/mp4" />
+                  <source src={novachatProject} type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
               </figure>

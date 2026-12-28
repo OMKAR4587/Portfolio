@@ -3,7 +3,18 @@ import { Link, useParams } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "../stylesheets/ProjectDetail.css";
-import KickshubHero from '../assets/images/kickshub-hero-section.png'
+import KickshubHero from "../assets/images/kickshub-hero-section.png";
+import NovachatHero from "../assets/images/Novachat/Novachat-image-5.png";
+import Novachat_Img_1 from "../assets/images/Novachat/Novachat-image-1.jpeg";
+import Novachat_Img_2 from "../assets/images/Novachat/Novachat-image-2.jpeg";
+import Novachat_Img_3 from "../assets/images/Novachat/Novachat-image-3.jpeg";
+import Novachat_Img_4 from "../assets/images/Novachat/Novachat-image-4.jpeg";
+import Novachat_Img_5 from "../assets/images/Novachat/Novachat-image-6.png";
+import Novachat_Img_6 from "../assets/images/Novachat/Novachat-image-7.png";
+import Novachat_Img_7 from "../assets/images/Novachat/Novachat-image-8.png";
+import Novachat_Img_8 from "../assets/images/Novachat/Novachat-image-9.png";
+import Novachat_Img_9 from "../assets/images/Novachat/Novachat-image-10.png";
+// import NovachatHero from "../assets/images/Novachat/Novachat-image-5.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -171,12 +182,8 @@ const projectDetails = {
     ],
     liveUrl: "https://novachat-ai-4wnw.onrender.com/",
     githubUrl: "https://github.com/OMKAR4587/NovaChat",
-    heroImage:
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=85",
-    images: [
-      "https://images.unsplash.com/photo-1675557009875-436f2e3f7e4b?auto=format&fit=crop&w=1800&q=85",
-      "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1800&q=85",
-    ],
+    heroImage: NovachatHero,
+    images: [Novachat_Img_1 ,Novachat_Img_2, Novachat_Img_3, Novachat_Img_4, Novachat_Img_5,Novachat_Img_6, Novachat_Img_7, Novachat_Img_8, Novachat_Img_9, Novachat_Img_10],
     next: "kickshub",
   },
 
@@ -313,18 +320,18 @@ function ProjectDetail() {
             stagger: 0.15,
           },
           "-=0.7",
-        )
-        // .from(
-        //   ".case-hero-visual",
-        //   {
-        //     clipPath: "inset(20% 15% 20% 15% round 20px)",
-        //     scale: 1.12,
-        //     autoAlpha: 0,
-        //     duration: 1.5,
-        //     ease: "power3.inOut",
-        //   },
-        //   "-=0.6",
-        // );
+        );
+      // .from(
+      //   ".case-hero-visual",
+      //   {
+      //     clipPath: "inset(20% 15% 20% 15% round 20px)",
+      //     scale: 1.12,
+      //     autoAlpha: 0,
+      //     duration: 1.5,
+      //     ease: "power3.inOut",
+      //   },
+      //   "-=0.6",
+      // );
 
       // 02 — HERO PARALLAX
       // gsap.to(".case-hero-visual img", {
@@ -571,9 +578,9 @@ function ProjectDetail() {
 
         <div className="case-hero-visual">
           <img src={project.heroImage} alt={`${project.title} visual`} />
-          <span className="case-image-caption">
+          {/* <span className="case-image-caption">
             {project.title} / SELECTED PROJECT
-          </span>
+          </span> */}
         </div>
 
         {/* <div className="case-scroll-cue">SCROLL TO EXPLORE ↓</div> */}
